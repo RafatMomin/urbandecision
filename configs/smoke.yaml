@@ -1,0 +1,32 @@
+# Fast end-to-end smoke test (a few minutes on CPU). Numbers from this config are NOT results.
+name: smoke
+offline_dir: data/offline_smoke
+checkpoint_dir: checkpoints_smoke
+results_dir: results_smoke
+seeds: [0]
+
+gpu_mem_fraction: 0.25
+min_free_vram_gb: 2.0
+
+env:
+  n_vehicles: 40
+  n_neighbors: 8
+  step_min: 2.0
+  episode_min: 30.0
+  patience_min: 10.0
+  target_rate_per_min: 1.5
+
+offline:
+  episodes_per_behavior: 3
+
+eval:
+  episodes_per_split: 2
+  splits: [id, zs_brooklyn]
+  reference_policies: [greedy]
+
+methods:
+  bc: {hidden: 64, layers: 2, dropout: 0.0, lr: 1.0e-3, batch: 64, steps: 60, warmup: 10, log_every: 30, ckpt_every: 30}
+  cql: {hidden: 64, layers: 2, lr: 1.0e-3, batch: 64, steps: 60, warmup: 10, gamma: 0.98, alpha: 1.0, tau: 0.005, log_every: 30, ckpt_every: 30}
+  dt: &dt {d_model: 32, n_layers: 1, n_heads: 2, context: 5, dropout: 0.0, lr: 1.0e-3, wd: 0.0, batch: 16, steps: 60, warmup: 10, rtg_scale: 5.0, target_quantile: 0.9, log_every: 30, ckpt_every: 30}
+  ocdt:
+    <<: *dt
