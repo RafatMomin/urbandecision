@@ -27,7 +27,8 @@
     },
     "phase5_train": {
       "desc": "Train BC / CQL / DT / OC-DT (3 seeds each)",
-      "status": "running"
+      "status": "done",
+      "note": "all runs finished (this session 124 min)"
     },
     "phase6_eval": {
       "desc": "Evaluate all methods on all splits, figures, tables",
@@ -75,11 +76,77 @@
       "ckpt": "checkpoints_resumetest\\dt\\seed0\\final.pt"
     },
     "default/bc/seed0": {
-      "status": "running",
+      "status": "done",
       "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
-      "step": 4000,
-      "ckpt": "checkpoints\\bc\\seed0\\last.pt"
+      "step": 20000,
+      "ckpt": "checkpoints\\bc\\seed0\\final.pt"
+    },
+    "default/bc/seed1": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 20000,
+      "ckpt": "checkpoints\\bc\\seed1\\final.pt"
+    },
+    "default/bc/seed2": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 20000,
+      "ckpt": "checkpoints\\bc\\seed2\\final.pt"
+    },
+    "default/cql/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 50000,
+      "ckpt": "checkpoints\\cql\\seed0\\final.pt"
+    },
+    "default/cql/seed1": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 50000,
+      "ckpt": "checkpoints\\cql\\seed1\\final.pt"
+    },
+    "default/cql/seed2": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 50000,
+      "ckpt": "checkpoints\\cql\\seed2\\final.pt"
+    },
+    "default/dt/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\dt\\seed0\\final.pt"
+    },
+    "default/dt/seed1": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\dt\\seed1\\final.pt"
+    },
+    "default/dt/seed2": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\dt\\seed2\\final.pt"
+    },
+    "default/ocdt/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\ocdt\\seed0\\final.pt"
+    },
+    "default/ocdt/seed1": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\ocdt\\seed1\\final.pt"
+    },
+    "default/ocdt/seed2": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 30000,
+      "ckpt": "checkpoints\\ocdt\\seed2\\final.pt"
     }
   },
-  "updated": "2026-12-03 19:54:53"
+  "updated": "2026-12-03 21:58:21"
 }
