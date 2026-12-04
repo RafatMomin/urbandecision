@@ -1,0 +1,1532 @@
+{
+  "generated_by": "urbandecision/eval/report.py",
+  "sources": "results/raw/*.json (one file per method x seed x split)",
+  "config": "default",
+  "episodes_per_split": 40,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "splits": {
+    "id": "Manhattan, held-out weekdays (Mar-Apr 2024)",
+    "zs_weekend": "Manhattan, weekends (Mar-Apr 2024)",
+    "zs_july": "Manhattan, unseen month (Jul 2024, excl. Jul 4)",
+    "zs_holiday": "Manhattan, July 4th holiday",
+    "zs_brooklyn": "Brooklyn, held-out weekdays (unseen region)",
+    "zs_queens": "Queens, held-out weekdays (unseen region)"
+  },
+  "methods": {
+    "bc": {
+      "id": {
+        "return": {
+          "mean": 68.53939514783521,
+          "std": 3.9066038114876216,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.501904593401261,
+          "std": 0.11085166073157625,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.6002875142007154,
+          "std": 0.011052386791778659,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.280624493689587,
+          "std": 0.14540776020999419,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.42199261446132,
+          "std": 0.2624390161735578,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1405.269378443559,
+          "std": 22.041992361006567,
+          "n_seeds": 3
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": 71.24527541905643,
+          "std": 1.4976837835678047,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.37282092087773,
+          "std": 0.038388000092499694,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.2817468744994654,
+          "std": 0.0028345165976623402,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.539461494187514,
+          "std": 0.03881858076283931,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 4.171713391433378,
+          "std": 0.19104944038552973,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1067.3943481252563,
+          "std": 6.182380455537438,
+          "n_seeds": 3
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": 22.579144643694164,
+          "std": 5.838879535179109,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.047445372419642,
+          "std": 0.15259328999284438,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7474591008687262,
+          "std": 0.031144734082516105,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.9538109369948506,
+          "std": 0.3352476115225804,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.973143111461876,
+          "std": 0.3702968230236252,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 802.9862923463185,
+          "std": 43.60441331580631,
+          "n_seeds": 3
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": 58.411573841695976,
+          "std": 7.548189126514269,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.4138053367849714,
+          "std": 0.14989896757787502,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.6162354409400755,
+          "std": 0.033461196214251844,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.1398067816036446,
+          "std": 0.39083235114788,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.439623307146245,
+          "std": 0.4464582828794687,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1247.7458951659253,
+          "std": 61.80191738300061,
+          "n_seeds": 3
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": 39.30121139933666,
+          "std": 1.8693397827993878,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.130045251787612,
+          "std": 0.04120069163286295,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.4363087653759856,
+          "std": 0.014931670031221464,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.633273102765282,
+          "std": 0.05812589071910158,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 8.002171328610684,
+          "std": 0.1515808017103553,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 2012.2720543561366,
+          "std": 49.17427481275575,
+          "n_seeds": 3
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": 56.871965600475676,
+          "std": 9.9088634413654,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.287271965170096,
+          "std": 0.25953913150328306,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.615772804777627,
+          "std": 0.02910730836789189,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.944943238738924,
+          "std": 0.40419501619615766,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.322194698928787,
+          "std": 0.5861377283087678,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1178.5676790992773,
+          "std": 56.19157528344421,
+          "n_seeds": 3
+        }
+      }
+    },
+    "cql": {
+      "id": {
+        "return": {
+          "mean": 99.51688273722925,
+          "std": 1.2620190290319737,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 6.737343891799909,
+          "std": 0.03513820065364314,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.5247264193540006,
+          "std": 0.004503406295249209,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.9138573150212567,
+          "std": 0.02748192863759845,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 3.7626176367205537,
+          "std": 0.02816798145465196,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1199.7774195671082,
+          "std": 4.253761383270536,
+          "n_seeds": 3
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": 71.45768019318581,
+          "std": 2.4506305154206913,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.45455303730121,
+          "std": 0.11226744864317827,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.3176684574815886,
+          "std": 0.01775756299547048,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.7254036131252845,
+          "std": 0.15356566121316909,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.020131184606027,
+          "std": 0.5865099163574578,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1173.1175118483804,
+          "std": 52.07886236316959,
+          "n_seeds": 3
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": 50.050882845943185,
+          "std": 1.7871744757875747,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 6.099389666000017,
+          "std": 0.11933118130589788,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.6597282740477693,
+          "std": 0.01007978393107636,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.682773968546341,
+          "std": 0.08312422144608614,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 4.053095030951918,
+          "std": 0.2417851580453609,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 683.2441675186157,
+          "std": 12.99230077801291,
+          "n_seeds": 3
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": 84.27237821002801,
+          "std": 0.9247846469756064,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 6.702067121990223,
+          "std": 0.04338442403884463,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.5443751375273839,
+          "std": 0.015036436153135208,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.94606981108586,
+          "std": 0.0782758695337851,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 3.8944385454604986,
+          "std": 0.10220830246650858,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1069.806877887249,
+          "std": 30.00315565501786,
+          "n_seeds": 3
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": 41.83720099801818,
+          "std": 9.418620040128143,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.15650718344396,
+          "std": 0.07096037994613524,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.4467382377409579,
+          "std": 0.025809877712522578,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.747993689638873,
+          "std": 0.4742744335324637,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 8.179283122547353,
+          "std": 0.27732009798848434,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 2100.7790385802405,
+          "std": 123.74099952091201,
+          "n_seeds": 3
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": 83.43191709868611,
+          "std": 0.5412517392512508,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 6.585256384068583,
+          "std": 0.018308179619298693,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.5600556620033122,
+          "std": 0.011604080452989374,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.8188734567599992,
+          "std": 0.06232938857070798,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 3.8639346256315146,
+          "std": 0.06802294272424958,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1035.0568461418504,
+          "std": 9.30157821307669,
+          "n_seeds": 3
+        }
+      }
+    },
+    "dt": {
+      "id": {
+        "return": {
+          "mean": 61.030960669765875,
+          "std": 3.301154461766711,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.43573745968988,
+          "std": 0.1275384721516524,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7910633513166917,
+          "std": 0.019078574823983667,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.058083862178028,
+          "std": 0.19686585354717637,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 8.013800320336294,
+          "std": 0.2059659943200164,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1897.9536712010702,
+          "std": 59.31270082558,
+          "n_seeds": 3
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": 41.34788162752986,
+          "std": 7.6938099867522105,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.948212795844517,
+          "std": 0.40640478578846384,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.39611896638077365,
+          "std": 0.02498463804423579,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.5678496296579638,
+          "std": 0.2889932866400061,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 9.853530000319834,
+          "std": 1.0727825347174496,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1456.695917959355,
+          "std": 100.3361532706794,
+          "n_seeds": 3
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": 45.37369382821023,
+          "std": 1.2175947544878791,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 6.839077234693067,
+          "std": 0.1139636369189857,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.762983126072549,
+          "std": 0.026470635196352763,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 0.8913156332758566,
+          "std": 0.09710574069009728,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 5.8734783805729665,
+          "std": 0.2903127747986121,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 806.7914589683214,
+          "std": 32.94814571902138,
+          "n_seeds": 3
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": 56.68990283926329,
+          "std": 1.9611987977943126,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.190000727263275,
+          "std": 0.13031603080442564,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7793660054318655,
+          "std": 0.017499854994281742,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.4184260492523513,
+          "std": 0.10990299961637011,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 7.631494503579361,
+          "std": 0.21515870798370773,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1592.9356278975804,
+          "std": 38.562723962014594,
+          "n_seeds": 3
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": 46.484192219724264,
+          "std": 6.136261330140103,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.712590826680024,
+          "std": 0.0624995777887717,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.5341279023714038,
+          "std": 0.02368437290166333,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.9877237565442916,
+          "std": 0.3586247424557892,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 9.508705244746528,
+          "std": 0.11335178075367197,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 2462.3652898284013,
+          "std": 78.72144706912364,
+          "n_seeds": 3
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": 55.81677152117093,
+          "std": 2.128912862502545,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.968473904441502,
+          "std": 0.08495385726055231,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7800510288531942,
+          "std": 0.0116961939092211,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.2914265709122024,
+          "std": 0.031191386563784763,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 7.411039698726836,
+          "std": 0.11717317136803378,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1546.3085497498687,
+          "std": 14.235854819573193,
+          "n_seeds": 3
+        }
+      }
+    },
+    "ocdt": {
+      "id": {
+        "return": {
+          "mean": 39.70015882956485,
+          "std": 7.584802920284881,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.904242572969444,
+          "std": 0.10308330442951873,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8111629336598263,
+          "std": 0.01451235291949975,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.780283336074401,
+          "std": 0.3550154125362727,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 8.641498011114601,
+          "std": 0.15935902037221494,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1937.018796435992,
+          "std": 28.077664086994346,
+          "n_seeds": 3
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": 31.074261743525664,
+          "std": 3.5430829329655977,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 10.423444398177907,
+          "std": 0.22221125855338206,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.43157690722882897,
+          "std": 0.01277816626897901,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.9120687251041328,
+          "std": 0.13158534872630104,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 10.98525326750143,
+          "std": 0.484878839632125,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1547.8583293233978,
+          "std": 56.38700934371966,
+          "n_seeds": 3
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": 41.46865481669704,
+          "std": 1.8501992003003973,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 7.0855853746831405,
+          "std": 0.08743550689654123,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8049966900774667,
+          "std": 0.024022610597622965,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.1357026086126767,
+          "std": 0.1667759829055876,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 6.383003971887036,
+          "std": 0.21046648050760805,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 862.480033147066,
+          "std": 35.76268398829456,
+          "n_seeds": 3
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": 41.6342639340957,
+          "std": 5.985129698158429,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.534882938431101,
+          "std": 0.1964017935144648,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8291931982502551,
+          "std": 0.017752852156240995,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.1760692719121777,
+          "std": 0.29554877753211667,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 8.22129736761673,
+          "std": 0.273649915373124,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1695.967462650935,
+          "std": 54.35538383853661,
+          "n_seeds": 3
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": 31.47265035544832,
+          "std": 6.856384786509671,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.8628725918822,
+          "std": 0.17911429826382913,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.5541913171918371,
+          "std": 0.020484822237866268,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 4.650946476769944,
+          "std": 0.38499541946856514,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 9.872534180313616,
+          "std": 0.3271872489039741,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 2482.498148815032,
+          "std": 96.14464871191298,
+          "n_seeds": 3
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": 44.11025117402275,
+          "std": 4.633764898579374,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.30723886049541,
+          "std": 0.12668823155563905,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8096470130088319,
+          "std": 0.01155371916378358,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.776020872853696,
+          "std": 0.18513659781006805,
+          "n_seeds": 3
+        },
+        "wait_served_min": {
+          "mean": 7.944237055715225,
+          "std": 0.17115609566417045,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1620.212405892588,
+          "std": 20.123374062873186,
+          "n_seeds": 3
+        }
+      }
+    },
+    "ref_demand_chasing": {
+      "id": {
+        "return": {
+          "mean": -45.52532355584204,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 9.656129444695683,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.8514909271364093,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 7.470624973196536,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 9.625007796693042,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1974.6232554674148,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": -83.25202924370767,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 12.826443406548318,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.5398938453878777,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 6.4020186101645224,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 15.40516795469,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1931.0817073124158,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": -121.93549432680011,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 9.250840187992681,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.9417620900084185,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 8.882270282693208,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 9.221186116824363,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1019.7007505178451,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": -59.516773375570764,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 9.609556212134198,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.8770029014039649,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 7.666964049786327,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 9.577571567666967,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1775.7343784213067,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": -123.48801912143827,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 10.877705436158958,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.6831076014948247,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 13.087276854105292,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 11.412836552825919,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 3104.5858827675133,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": -68.997703493461,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 9.459174058946731,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.8801834932513307,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 7.95138121990487,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 9.44136870354214,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1707.8951283335687,
+          "std": null,
+          "n_seeds": 1
+        }
+      }
+    },
+    "ref_greedy": {
+      "id": {
+        "return": {
+          "mean": 71.30331513002514,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 8.295440471033189,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.9191155275326386,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.2196093827113508,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 8.193964412906231,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 2165.856255936623,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_brooklyn": {
+        "return": {
+          "mean": -13.188445417881017,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 12.503334251707207,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.5794326140759222,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.672477728053928,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 14.428853625658874,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 2128.252434655548,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_holiday": {
+        "return": {
+          "mean": 57.24744519583883,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 6.057950539081408,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.973600987417437,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 1.2469046943075954,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 5.96098287063238,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1048.5307520985602,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_july": {
+        "return": {
+          "mean": 73.13243462122975,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 7.814453294808959,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.9394155941995935,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.768865633811802,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 7.697133540777314,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1938.0046295762063,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_queens": {
+        "return": {
+          "mean": 51.98999301031231,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 10.060737046996193,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.6574193136681397,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 4.702559263743461,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 10.154934390409213,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 2973.486736853418,
+          "std": null,
+          "n_seeds": 1
+        }
+      },
+      "zs_weekend": {
+        "return": {
+          "mean": 62.7889430230111,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_all_min": {
+          "mean": 7.752209748516409,
+          "std": null,
+          "n_seeds": 1
+        },
+        "fulfillment_rate": {
+          "mean": 0.9357921288517981,
+          "std": null,
+          "n_seeds": 1
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 2.7106508394517,
+          "std": null,
+          "n_seeds": 1
+        },
+        "wait_served_min": {
+          "mean": 7.688579707471992,
+          "std": null,
+          "n_seeds": 1
+        },
+        "revenue": {
+          "mean": 1855.3632527470588,
+          "std": null,
+          "n_seeds": 1
+        }
+      }
+    }
+  },
+  "zero_shot_gap": {
+    "bc": {
+      "zs_weekend": {
+        "mean": 11.66742954735954,
+        "std": 6.002588494474389,
+        "n_seeds": 3
+      },
+      "zs_july": {
+        "mean": 10.127821306139232,
+        "std": 3.9325883144542986,
+        "n_seeds": 3
+      },
+      "zs_holiday": {
+        "mean": 45.96025050414105,
+        "std": 2.281175177270634,
+        "n_seeds": 3
+      },
+      "zs_brooklyn": {
+        "mean": -2.7058802712211993,
+        "std": 3.3838978334487173,
+        "n_seeds": 3
+      },
+      "zs_queens": {
+        "mean": 29.23818374849856,
+        "std": 2.3700822851272685,
+        "n_seeds": 3
+      }
+    },
+    "cql": {
+      "zs_weekend": {
+        "mean": 16.08496563854315,
+        "std": 1.5493378088129024,
+        "n_seeds": 3
+      },
+      "zs_july": {
+        "mean": 15.244504527201258,
+        "std": 1.928611085777256,
+        "n_seeds": 3
+      },
+      "zs_holiday": {
+        "mean": 49.46599989128608,
+        "std": 2.893425884606272,
+        "n_seeds": 3
+      },
+      "zs_brooklyn": {
+        "mean": 28.05920254404346,
+        "std": 3.640836128168807,
+        "n_seeds": 3
+      },
+      "zs_queens": {
+        "mean": 57.67968173921108,
+        "std": 10.680635377052132,
+        "n_seeds": 3
+      }
+    },
+    "dt": {
+      "zs_weekend": {
+        "mean": 5.214189148594937,
+        "std": 4.68874063927752,
+        "n_seeds": 3
+      },
+      "zs_july": {
+        "mean": 4.341057830502588,
+        "std": 3.971434635441867,
+        "n_seeds": 3
+      },
+      "zs_holiday": {
+        "mean": 15.657266841555641,
+        "std": 2.3991433012060814,
+        "n_seeds": 3
+      },
+      "zs_brooklyn": {
+        "mean": 19.683079042236013,
+        "std": 4.40034859676238,
+        "n_seeds": 3
+      },
+      "zs_queens": {
+        "mean": 14.546768450041613,
+        "std": 5.865778716784982,
+        "n_seeds": 3
+      }
+    },
+    "ocdt": {
+      "zs_weekend": {
+        "mean": -4.410092344457907,
+        "std": 3.6898193831494783,
+        "n_seeds": 3
+      },
+      "zs_july": {
+        "mean": -1.9341051045308493,
+        "std": 1.6867019545311506,
+        "n_seeds": 3
+      },
+      "zs_holiday": {
+        "mean": -1.7684959871321944,
+        "std": 6.204257668949784,
+        "n_seeds": 3
+      },
+      "zs_brooklyn": {
+        "mean": 8.625897086039183,
+        "std": 5.485156569899643,
+        "n_seeds": 3
+      },
+      "zs_queens": {
+        "mean": 8.227508474116528,
+        "std": 0.7539998985983465,
+        "n_seeds": 3
+      }
+    },
+    "ref_demand_chasing": {
+      "zs_weekend": {
+        "mean": 23.47237993761896,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_july": {
+        "mean": 13.991449819728722,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_holiday": {
+        "mean": 76.41017077095808,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_brooklyn": {
+        "mean": 37.726705687865625,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_queens": {
+        "mean": 77.96269556559622,
+        "std": null,
+        "n_seeds": 1
+      }
+    },
+    "ref_greedy": {
+      "zs_weekend": {
+        "mean": 8.51437210701404,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_july": {
+        "mean": -1.829119491204608,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_holiday": {
+        "mean": 14.055869934186312,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_brooklyn": {
+        "mean": 84.49176054790615,
+        "std": null,
+        "n_seeds": 1
+      },
+      "zs_queens": {
+        "mean": 19.31332211971283,
+        "std": null,
+        "n_seeds": 1
+      }
+    }
+  },
+  "objective_sweep": {
+    "dt": {
+      "balanced": {
+        "wait_served_min": {
+          "mean": 8.013800320336294,
+          "std": 0.2059659943200164,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.43573745968988,
+          "std": 0.1275384721516524,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1897.9536712010702,
+          "std": 59.31270082558,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7910633513166917,
+          "std": 0.019078574823983667,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.058083862178028,
+          "std": 0.19686585354717637,
+          "n_seeds": 3
+        }
+      },
+      "max_revenue": {
+        "wait_served_min": {
+          "mean": 8.013800320336294,
+          "std": 0.2059659943200164,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.43573745968988,
+          "std": 0.1275384721516524,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1897.9536712010702,
+          "std": 59.31270082558,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7910633513166917,
+          "std": 0.019078574823983667,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.058083862178028,
+          "std": 0.19686585354717637,
+          "n_seeds": 3
+        }
+      },
+      "min_wait": {
+        "wait_served_min": {
+          "mean": 8.013800320336294,
+          "std": 0.2059659943200164,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.43573745968988,
+          "std": 0.1275384721516524,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1897.9536712010702,
+          "std": 59.31270082558,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.7910633513166917,
+          "std": 0.019078574823983667,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.058083862178028,
+          "std": 0.19686585354717637,
+          "n_seeds": 3
+        }
+      }
+    },
+    "ocdt": {
+      "balanced": {
+        "wait_served_min": {
+          "mean": 8.641498011114601,
+          "std": 0.15935902037221494,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.904242572969444,
+          "std": 0.10308330442951873,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1937.018796435992,
+          "std": 28.077664086994346,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8111629336598263,
+          "std": 0.01451235291949975,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.780283336074401,
+          "std": 0.3550154125362727,
+          "n_seeds": 3
+        }
+      },
+      "max_revenue": {
+        "wait_served_min": {
+          "mean": 8.874775421302616,
+          "std": 0.22976768476932724,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 9.056866614365761,
+          "std": 0.17014786383893843,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 2005.2814216971394,
+          "std": 51.35928608327169,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8406129185302582,
+          "std": 0.01806245367178321,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 4.352579686840376,
+          "std": 0.430698462483045,
+          "n_seeds": 3
+        }
+      },
+      "min_wait": {
+        "wait_served_min": {
+          "mean": 8.468958314059783,
+          "std": 0.1860888772372982,
+          "n_seeds": 3
+        },
+        "wait_all_min": {
+          "mean": 8.759569921592353,
+          "std": 0.1455961796144333,
+          "n_seeds": 3
+        },
+        "revenue": {
+          "mean": 1934.5952128807705,
+          "std": 33.97178843737058,
+          "n_seeds": 3
+        },
+        "fulfillment_rate": {
+          "mean": 0.8125703862425485,
+          "std": 0.0047844324533392,
+          "n_seeds": 3
+        },
+        "empty_miles_per_vehicle": {
+          "mean": 3.8407156280738612,
+          "std": 0.31259389552851874,
+          "n_seeds": 3
+        }
+      }
+    }
+  },
+  "headline": {
+    "definition": "DT vs BC on the in-distribution split; zero-shot return = mean over zs_weekend, zs_july, zs_holiday, zs_brooklyn, zs_queens. Pre-registered in report.py.",
+    "policy": "dt",
+    "baseline": "bc",
+    "wait_change_pct": 12.447943780970322,
+    "wait_policy_min": 8.43573745968988,
+    "wait_baseline_min": 7.501904593401261,
+    "fulfillment_policy": 0.7910633513166917,
+    "fulfillment_baseline": 0.6002875142007154,
+    "id_return_policy": 61.030960669765875,
+    "zero_shot_return_policy": 49.14248840717971,
+    "zero_shot_return_baseline": 49.68183418085178,
+    "fulfillment_greedy_ref": 0.9191155275326386,
+    "wait_greedy_ref_min": 8.295440471033189
+  }
+}

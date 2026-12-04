@@ -1,0 +1,19 @@
+{
+  "training_minutes_per_run": {
+    "bc/seed0": 1.5,
+    "bc/seed1": 1.4,
+    "bc/seed2": 1.5,
+    "cql/seed0": 6.0,
+    "cql/seed1": 27.6,
+    "cql/seed2": 3.4,
+    "dt/seed0": 10.5,
+    "dt/seed1": 14.1,
+    "dt/seed2": 14.3,
+    "ocdt/seed0": 12.4,
+    "ocdt/seed1": 14.5,
+    "ocdt/seed2": 15.6
+  },
+  "training_minutes_total": 122.8,
+  "evaluation_minutes": 28.7,
+  "note": "wall-clock minutes of the training loop per run (excludes ~1-2 min dataset loading per run); GPU shared with another job, capped at 25% VRAM"
+}
