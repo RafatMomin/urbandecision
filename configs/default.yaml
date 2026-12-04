@@ -1,0 +1,67 @@
+# Full experiment configuration. All numbers in the README come from runs with this file.
+name: default
+offline_dir: data/offline
+checkpoint_dir: checkpoints
+results_dir: results
+seeds: [0, 1, 2]
+
+# polite GPU sharing (another long job may be using the GPU)
+gpu_mem_fraction: 0.25
+min_free_vram_gb: 2.0
+
+env:
+  n_vehicles: 40
+  n_neighbors: 8
+  step_min: 2.0
+  episode_min: 120.0
+  patience_min: 10.0
+  target_rate_per_min: 1.5
+
+offline:
+  episodes_per_behavior: 60
+
+eval:
+  episodes_per_split: 40
+  splits: [id, zs_weekend, zs_july, zs_holiday, zs_brooklyn, zs_queens]
+  reference_policies: [greedy, demand_chasing]
+
+methods:
+  bc:
+    hidden: 256
+    layers: 2
+    dropout: 0.1
+    lr: 3.0e-4
+    batch: 512
+    steps: 20000
+    warmup: 500
+    log_every: 1000
+    ckpt_every: 2000
+  cql:
+    hidden: 256
+    layers: 2
+    lr: 3.0e-4
+    batch: 512
+    steps: 50000
+    warmup: 500
+    gamma: 0.98      # per 2-minute env step; discount = gamma ** (steps between decisions)
+    alpha: 1.0       # CQL(H) regulariser weight
+    tau: 0.005
+    log_every: 2500
+    ckpt_every: 2500
+  dt: &dt
+    d_model: 128
+    n_layers: 3
+    n_heads: 4
+    context: 20
+    dropout: 0.1
+    lr: 3.0e-4
+    wd: 1.0e-4
+    batch: 128
+    steps: 30000
+    warmup: 1000
+    rtg_scale: 5.0
+    target_quantile: 0.9
+    log_every: 1500
+    ckpt_every: 1500
+  ocdt:
+    <<: *dt
