@@ -240,8 +240,8 @@ def figures(s: dict, per_seed: pd.DataFrame, cfg: dict):
                 sd = [sw[o][metric]["std"] or 0 for o in objs]
                 ax.bar(np.arange(3) + (j - 0.5) * 0.38, mu, 0.36, yerr=sd, color=COLORS[m], label=LABEL[m],
                        edgecolor="white", error_kw={"elinewidth": 1, "ecolor": "#333333", "capsize": 2})
-                for xi, v in enumerate(mu):
-                    ax.text(xi + (j - 0.5) * 0.38, v, f"{v:.1f}" if metric != "revenue" else f"{v:.0f}",
+                for xi, (v, e) in enumerate(zip(mu, sd)):
+                    ax.text(xi + (j - 0.5) * 0.38, v + e + 0.01 * max(mu), f"{v:.1f}" if metric != "revenue" else f"{v:.0f}",
                             ha="center", va="bottom", fontsize=8, color="#333333")
             ax.set_xticks(range(3), ["objective:\nmin_wait", "objective:\nbalanced", "objective:\nmax_revenue"])
             ax.set_title(lab, loc="left", fontsize=10)
