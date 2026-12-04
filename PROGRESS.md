@@ -8,7 +8,7 @@ Last update: 2026-12-03 22:30:26
 | Phase | Status | Notes |
 |---|---|---|
 | phase0_setup: Setup: venv, resource check, repo skeleton | **done** | venv .venv, torch 2.6.0+cu124; GPU shared with D:/Paper job -> 25% VRAM cap, idle priority |
-| phase1_literature: Literature check -> docs/related_work.md | **done** | docs/related_work.md (both papers read; TG-DT from PDF, MODA from arXiv HTML) |
+| phase1_literature: Literature check -> docs/related_work.md | **done** | docs/related_work.md |
 | phase2_data: Download + clean NYC TLC data -> data/processed/ | **done** | Mar+Apr+Jul 2024 yellow trips, ~95% kept after cleaning |
 | phase3_simulator: Gymnasium dispatch simulator + tests | **done** | urbandecision/envs, 12 pytest tests pass, configs/smoke.yaml end-to-end in 40 s |
 | phase4_offline_data: Behavior-policy trajectories (D4RL format) | **done** | data/offline/*.npz |

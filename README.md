@@ -258,31 +258,16 @@ temporal demand shift. It does not beat CQL or BC on the scalar return, and its 
 - **Scale.** 3 seeds, 40 evaluation episodes per split, small models. Differences
   within about one standard deviation should not be read as real.
 - **Objective token, not language.** OC-DT is conditioned on a 4-number weight vector, not on
-  natural-language task descriptions as in TG-DT.
+  natural-language task descriptions.
 
 ## Related work
 
-Short, beginner-friendly summaries and what we borrow are in [`docs/related_work.md`](docs/related_work.md).
+What each method is and how it is used here: [`docs/related_work.md`](docs/related_work.md).
 
-- X. Zhang, J. Martinez, Y. Li, Y. Zhang. *Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment.* ICML 2026. [poster page](https://icml.cc/virtual/2026/poster/62096)
-- X. Zhao, Y. Zhang, X. Zhang, Y. Yang, Y. Xie, Y. Li, J. Luo. *Urban-Focused Multi-Task Offline Reinforcement Learning with Contrastive Data Sharing.* KDD 2024. [arXiv:2406.14054](https://arxiv.org/abs/2406.14054)
-
-```bibtex
-@inproceedings{zhang2026tgdt,
-  title     = {Decision Transformers As Zero-Shot Learners via Text-Behavior Alignment},
-  author    = {Zhang, Xin and Martinez, Jonathan and Li, Yanhua and Zhang, Yingxue},
-  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  series    = {PMLR},
-  volume    = {306},
-  year      = {2026}
-}
-@inproceedings{zhao2024moda,
-  title     = {Urban-Focused Multi-Task Offline Reinforcement Learning with Contrastive Data Sharing},
-  author    = {Zhao, Xinbo and Zhang, Yingxue and Zhang, Xin and Yang, Yu and Xie, Yiqun and Li, Yanhua and Luo, Jun},
-  booktitle = {Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
-  year      = {2024},
-  doi       = {10.1145/3637528.3671823}
-}
-```
+- L. Chen et al. *Decision Transformer: Reinforcement Learning via Sequence Modeling.* NeurIPS 2021. [arXiv:2106.01345](https://arxiv.org/abs/2106.01345)
+- A. Kumar et al. *Conservative Q-Learning for Offline Reinforcement Learning.* NeurIPS 2020. [arXiv:2006.04779](https://arxiv.org/abs/2006.04779)
+- B. Zhu, M. Dang, A. Grover. *Scaling Pareto-Efficient Decision Making via Offline Multi-Objective RL.* ICLR 2023. [arXiv:2305.00567](https://arxiv.org/abs/2305.00567)
+- J. Fu et al. *D4RL: Datasets for Deep Data-Driven Reinforcement Learning.* 2020. [arXiv:2004.07219](https://arxiv.org/abs/2004.07219)
+- K. Lin et al. *Efficient Collaborative Multi-Agent Deep Reinforcement Learning for Large-Scale Fleet Management.* KDD 2018. [arXiv:1802.06444](https://arxiv.org/abs/1802.06444)
 
 Data: NYC Taxi & Limousine Commission, [TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).

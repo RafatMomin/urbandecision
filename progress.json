@@ -8,7 +8,7 @@
     "phase1_literature": {
       "desc": "Literature check -> docs/related_work.md",
       "status": "done",
-      "note": "docs/related_work.md (both papers read; TG-DT from PDF, MODA from arXiv HTML)"
+      "note": "docs/related_work.md"
     },
     "phase2_data": {
       "desc": "Download + clean NYC TLC data -> data/processed/",
