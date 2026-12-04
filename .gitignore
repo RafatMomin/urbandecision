@@ -1,0 +1,26 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# data (reproduce with scripts/download_data.sh + run_pipeline.py)
+data/raw/
+data/processed/
+data/offline/
+data/offline_smoke/
+
+# model checkpoints and smoke outputs
+checkpoints/
+checkpoints_*/
+results_smoke/
+*.pt
+*.tmp
+
+# machine-local logs (contain process lists of this machine)
+logs/
+
+# editor / tool folders
+.claude/
+.vscode/
+.idea/

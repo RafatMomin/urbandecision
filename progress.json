@@ -1,0 +1,85 @@
+{
+  "phases": {
+    "phase0_setup": {
+      "desc": "Setup: venv, resource check, repo skeleton",
+      "status": "done",
+      "note": "venv .venv, torch 2.6.0+cu124; GPU shared with D:/Paper job -> 25% VRAM cap, idle priority"
+    },
+    "phase1_literature": {
+      "desc": "Literature check -> docs/related_work.md",
+      "status": "done",
+      "note": "docs/related_work.md (both papers read; TG-DT from PDF, MODA from arXiv HTML)"
+    },
+    "phase2_data": {
+      "desc": "Download + clean NYC TLC data -> data/processed/",
+      "status": "done",
+      "note": "Mar+Apr+Jul 2024 yellow trips, ~95% kept after cleaning"
+    },
+    "phase3_simulator": {
+      "desc": "Gymnasium dispatch simulator + tests",
+      "status": "done",
+      "note": "urbandecision/envs, 12 pytest tests pass, configs/smoke.yaml end-to-end in 40 s"
+    },
+    "phase4_offline_data": {
+      "desc": "Behavior-policy trajectories (D4RL format)",
+      "status": "done",
+      "note": "data/offline/*.npz"
+    },
+    "phase5_train": {
+      "desc": "Train BC / CQL / DT / OC-DT (3 seeds each)",
+      "status": "running"
+    },
+    "phase6_eval": {
+      "desc": "Evaluate all methods on all splits, figures, tables",
+      "status": "running",
+      "note": "evaluated ocdt seed 0"
+    },
+    "phase7_push": {
+      "desc": "Repo polish + push to GitHub",
+      "status": "pending"
+    },
+    "phase8_profile": {
+      "desc": "Profile README section + animated SVG",
+      "status": "pending"
+    }
+  },
+  "runs": {
+    "smoke/bc/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 60,
+      "ckpt": "checkpoints_smoke\\bc\\seed0\\final.pt"
+    },
+    "smoke/cql/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 60,
+      "ckpt": "checkpoints_smoke\\cql\\seed0\\final.pt"
+    },
+    "smoke/dt/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 60,
+      "ckpt": "checkpoints_smoke\\dt\\seed0\\final.pt"
+    },
+    "smoke/ocdt/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 60,
+      "ckpt": "checkpoints_smoke\\ocdt\\seed0\\final.pt"
+    },
+    "resumetest/dt/seed0": {
+      "status": "done",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 4000,
+      "ckpt": "checkpoints_resumetest\\dt\\seed0\\final.pt"
+    },
+    "default/bc/seed0": {
+      "status": "running",
+      "device": "cuda:0 shared (6.9 GB free) -> capped at 25% of VRAM",
+      "step": 4000,
+      "ckpt": "checkpoints\\bc\\seed0\\last.pt"
+    }
+  },
+  "updated": "2026-12-03 19:54:53"
+}
