@@ -56,8 +56,8 @@ behaviour policies, in the spirit of D4RL's "medium" and "mixed" datasets.
 
 ## Reinforcement learning for taxi fleets
 
-Lin et al., *Efficient Large-Scale Fleet Management via Multi-Agent Deep
-Reinforcement Learning*, KDD 2018. [arXiv:1802.06444](https://arxiv.org/abs/1802.06444)
+Lin et al., *Efficient Collaborative Multi-Agent Deep Reinforcement Learning for
+Large-Scale Fleet Management*, KDD 2018. [arXiv:1802.06444](https://arxiv.org/abs/1802.06444)
 
 Treating each vehicle as an agent that shares one policy, and deciding
 dispatch/repositioning over a zone grid, is a common setup for fleet management.
